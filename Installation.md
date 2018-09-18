@@ -22,7 +22,7 @@ You might also take a look at [Issue #106](https://github.com/electerious/Lychee
 The easiest way to download Lychee is with `git`:
 
 ```
-git clone https://github.com/LycheeOrg/Lychee.git
+git clone --recurse-submodules https://github.com/LycheeOrg/Lychee.git
 ```
 
 You can also use the [direct download](https://github.com/LycheeOrg/Lychee/archive/master.zip).
