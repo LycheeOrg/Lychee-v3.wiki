@@ -24,7 +24,12 @@ The easiest way to download Lychee is with `git`:
 ```
 git clone --recurse-submodules https://github.com/LycheeOrg/Lychee.git
 ```
+This will also download this wiki and the source of [Lychee frontend](https://github.com/LycheeOrg/Lychee-front/).
 
+For a lighter installation, use:
+```
+git clone https://github.com/LycheeOrg/Lychee.git
+```
 You can also use the [direct download](https://github.com/LycheeOrg/Lychee/archive/master.zip).
 
 ### 3. Permissions
