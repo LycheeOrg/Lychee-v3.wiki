@@ -8,13 +8,15 @@ First you have to install the following dependencies:
 After [installing Node.js](http://nodejs.org) you can use the included `npm` package manager to download all dependencies:
 
 ```
+git submodule init
+git submodule update Lychee-front
 cd Lychee-front/
 npm install
 ```
 
 ### Build
 
-The Gulpfile is located in `src/` and can be executed using the `npm run compile` command.
+The Gulpfile is located in `Lychee-front/` and can be executed using the `npm run compile` command.
 
 ### Watch for changes
 
