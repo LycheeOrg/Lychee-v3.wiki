@@ -79,7 +79,7 @@ There's a problem with images compressed by ImageOptim. [Read more.](https://git
 
 #### How to change the title of the site?
 
-[changing the title](https://github.com/electerious/Lychee/blob/master/index.html#L6) should do the job.
+[changing the title](https://github.com/LycheeOrg/Lychee/blob/master/index.html#L6) should do the job.
 
 #### How to reset username and password?
 Simply delete the whole `lychee_settings` table from the database. Lychee will regenerate it and ask you to enter a new username and password.

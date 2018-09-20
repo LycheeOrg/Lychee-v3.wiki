@@ -1,6 +1,6 @@
 ### Update requirements
 
-- Your system must comply with the latest [system requirements](https://github.com/LycheeOrg/Lychee/blob/master/docs/Installation.md) of Lychee.
+- Your system must comply with the latest [system requirements](Installation) of Lychee.
 - Ensure that your current version is greater than 2.7.0. Updates from older Lychee versions aren't supported.
 
 ### Update with `git`
@@ -19,4 +19,4 @@ git pull
 
 ### Changelog
 
-Take a look at the [Changelog](Changelog.md) to see what's new.
+Take a look at the [Changelog](Changelog) to see what's new.

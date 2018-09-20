@@ -8,7 +8,7 @@ First you have to install the following dependencies:
 After [installing Node.js](http://nodejs.org) you can use the included `npm` package manager to download all dependencies:
 
 ```
-cd src/
+cd Lychee-front/
 npm install
 ```
 
