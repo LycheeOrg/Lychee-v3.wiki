@@ -26,12 +26,6 @@ git clone --recurse-submodules https://github.com/LycheeOrg/Lychee.git
 ```
 This will also download this Wiki and the source of [Lychee frontend](https://github.com/LycheeOrg/Lychee-front/).
 
-For a lighter installation, use:
-```
-git clone https://github.com/LycheeOrg/Lychee.git
-```
-You can also use the [direct download](https://github.com/LycheeOrg/Lychee/archive/master.zip).
-
 ### 3. Permissions
 
 Change the permissions of `uploads/`, `data/` and all their subfolders. Sufficient read/write privileges are required.
