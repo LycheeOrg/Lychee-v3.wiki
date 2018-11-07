@@ -19,13 +19,14 @@ You might also take a look at [Issue #106](https://github.com/electerious/Lychee
 
 ### 2. Download and install dependencies
 
-The easiest way to download Lychee is with `git`:
+The easiest way to download Lychee is with `git` and install php libraries with composer:
 
 ```
 git clone --recurse-submodules https://github.com/LycheeOrg/Lychee.git
 cd Lychee
 composer update
 ```
+
 This will also download this Wiki and the source of [Lychee frontend](https://github.com/LycheeOrg/Lychee-front/).
 
 ### 3. Permissions
