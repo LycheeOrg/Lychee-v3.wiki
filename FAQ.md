@@ -66,7 +66,11 @@ mysql -u user -p Lychee < lychee_backup.sql
 No. Lychee has it's own folder-structure and database. Please upload or import all your photos to use them.
 
 #### Can I upload videos?
-No. Video support is not planned.
+Yes, but you will need to change this property for a bigger value:
+```
+upload_max_filesize = 20M
+```
+
 
 #### Is it possible to create multiple users?
 [No, not yet.](https://github.com/electerious/Lychee/issues/132) and [here](https://github.com/LycheeOrg/Lychee/issues/30)
