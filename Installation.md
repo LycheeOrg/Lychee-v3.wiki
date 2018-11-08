@@ -15,7 +15,7 @@ upload_max_filesize = 20M
 memory_limit = 256M
 ```
 
-You might also take a look at [Issue #106](https://github.com/electerious/Lychee/issues/106) if you are using nginx or in the [FAQ](https://github.com/LycheeOrg/Lychee/wiki/FAQ#i-cant-upload-photos) if you are using CGI or FastCGI.
+You might also take a look at the [FAQ](https://github.com/LycheeOrg/Lychee/wiki/FAQ#i-cant-upload-photos).
 
 ### 2. Download and install dependencies
 
