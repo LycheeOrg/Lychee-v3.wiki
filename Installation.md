@@ -23,13 +23,19 @@ The easiest way to download Lychee is with `git` and install php libraries with 
 
 ```
 git clone --recurse-submodules https://github.com/LycheeOrg/Lychee.git
-cd Lychee
-composer update
 ```
 
 This will also download this Wiki and the source of [Lychee frontend](https://github.com/LycheeOrg/Lychee-front/).
 
-### 3. Permissions
+### 3. Install PHP dependencies
+
+First install [composer](https://getcomposer.org/) if not already available then do:
+```
+cd Lychee
+composer update
+```
+
+### 4. Permissions
 
 Change the permissions of `uploads/`, `data/` and all their subfolders. Sufficient read/write privileges are required.
 
@@ -37,7 +43,8 @@ Change the permissions of `uploads/`, `data/` and all their subfolders. Sufficie
 chmod -R 775 uploads/ data/
 ```
 
-### 4. Finish
+### 5. Finish
 
 Open Lychee in your browser and follow the given steps.
+
 If you have trouble, take a look at the [FAQ](FAQ).
