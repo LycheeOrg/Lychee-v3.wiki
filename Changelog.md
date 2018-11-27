@@ -1,3 +1,13 @@
+## v3.2.5
+
+Released November 26, 2018
+
+- `Fixed` Error when cloning to Windows (#110)
+- `Fixed` Bug where descriptions didn't load for photos (#116)
+- `New` Content Security Policy added (#91, #92)
+- `New` Masonry grid (justified) layout added (#95)
+- `New` Creative Commons licenses available as photo metadata (#71)
+
 ## v3.1.6
 
 Released March 20, 2017
