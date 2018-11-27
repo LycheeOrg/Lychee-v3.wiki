@@ -21,7 +21,7 @@ You might also take a look at the [FAQ](https://github.com/LycheeOrg/Lychee/wiki
 
 Since release 3.2.0, Lychee allows the upload of videos. In order to have thumbnails for the uploaded videos, you will need to do the following:
 1. Install `ffmpeg` on your server system
-1. [Install PHP dependencies](https://github.com/LycheeOrg/Lychee/wiki/Installation/_edit#3-install-php-dependencies) (php-ffmpeg is needed)
+1. [Install PHP dependencies](https://github.com/LycheeOrg/Lychee/wiki/Installation#3-install-php-dependencies) (php-ffmpeg is needed)
 1. Adjust the `upload_max_filesize` limit in your `php.ini` according to your needs, e.g. `upload_max_filesize=150m`
 
 Note: As soon as `php-ffmpeg` is available, Lychee tries to create thumbnails for uploaded videos. If `php-ffmpeg`is available but not `ffmpeg`, Lychee will fail to upload a video into the gallery.
