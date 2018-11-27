@@ -38,10 +38,10 @@ Released November 20,2018
 
 Released November 12, 2018
 
-* Provide with a new panel for settings.
-* Allow video upload. (#4)
-* Solve picture ordering bug.
-* Add localization (so far in English, French, Dutch and Simplified Chinese) (#48, #53, #54, #55, #87, #94)
+* `Fixes` Picture ordering bug.
+* `New` Panel for settings.
+* `New` Allow video upload. (#4)
+* `New` localization (so far in English, French, Dutch and Simplified Chinese) (#48, #53, #54, #55, #87, #94)
 
 [OPTIONAL] In order to have Thumbnail for video you will need to use [composer](https://getcomposer.org/):
 ```
