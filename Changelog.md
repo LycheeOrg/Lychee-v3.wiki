@@ -2,11 +2,52 @@
 
 Released November 26, 2018
 
-- `Fixed` Error when cloning to Windows (#110)
-- `Fixed` Bug where descriptions didn't load for photos (#116)
-- `New` Content Security Policy added (#91, #92)
-- `New` Masonry grid (justified) layout added (#95)
 - `New` Creative Commons licenses available as photo metadata (#71)
+- `New` "Copy to..." option is now available
+
+## v3.2.3 and v3.2.4
+
+Released November 22, 2018
+
+- `Fixes` #112, #111 (quick fix), #110, #109, #105, LycheeOrg/Lychee-front#16.
+- `New` small pictures (for the justified-layout)
+- `New` Lens information
+- `New` Displaying EXIF data as an overlay in the image view.
+
+## v3.2.2
+
+Released November 21, 2018
+
+- `New` German translations (#104)
+- `New` support for justified-layout (#95)
+
+Justified Layout is available as an option in the settings. It will only works with Imagick and medium.
+Lychee-front will require a npm install (only for devs).
+
+## v3.2.1
+
+Released November 20,2018
+
+- `Fixed` small bugs
+- `Fixed` SQL updated not applied
+- `New` Swedish support (#101)
+- `New` multi selection with CTRL (#36)
+- `New` Content Security Policy via .htaccess  (#91, #92)
+
+## v3.2.0
+
+Released November 12, 2018
+
+* Provide with a new panel for settings.
+* Allow video upload. (#4)
+* Solve picture ordering bug.
+* Add localization (so far in English, French, Dutch and Simplified Chinese) (#48, #53, #54, #55, #87, #94)
+
+[OPTIONAL] In order to have Thumbnail for video you will need to use [composer](https://getcomposer.org/):
+```
+cd Lychee
+composer update
+```
 
 ## v3.1.6
 
