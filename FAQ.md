@@ -71,6 +71,26 @@ Yes, but you will need to change this property for a bigger value:
 upload_max_filesize = 20M
 ```
 
+#### Why don't my videos have thumbnails?
+You will need ffmpeg installed on your server, and to have installed php-ffmpeg using composer as detailed in the [Installation Guide](https://github.com/LycheeOrg/Lychee/wiki/Installation).
+
+If you are still having problems, check your Lychee log. If you are still getting a `Could not create thumbnail for video because FFMPEG is not available.` error, you may need to specify the location of your ffmpeg and ffprobe binaries. In `php/Modules/Photo.php` replace
+```
+$ffprobe = FFMpeg\FFProbe::create();
+$ffmpeg = FFMpeg\FFMpeg::create();
+```
+with
+```
+$ffprobe = FFMpeg\FFProbe::create(array(
+        'ffmpeg.binaries'  => '/usr/bin/ffmpeg',
+        'ffprobe.binaries' => '/usr/bin/ffprobe',
+$ffmpeg = FFMpeg\FFMpeg::create(array(
+        'ffmpeg.binaries'  => '/usr/bin/ffmpeg',
+        'ffprobe.binaries' => '/usr/bin/ffprobe',
+));
+```
+using your correct binary locations. If unsure, you can try running `which ffmpeg` on the server.
+
 
 #### Is it possible to create multiple users?
 [No, not yet.](https://github.com/electerious/Lychee/issues/132) and [here](https://github.com/LycheeOrg/Lychee/issues/30)
