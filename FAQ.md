@@ -30,8 +30,11 @@ memory_limit = 256M
 #### Which browsers are supported?
 Lychee supports the latest versions of Google Chrome, Apple Safari, Mozilla Firefox, Opera and Microsoft Internet Explorer. Make sure you are always running the newest version.
 
-#### Which image file formats are supported?
-You can upload `*.png`, `*.jpeg` and `*.gif` photos.
+#### Which file formats are supported?
+Since 3.2.1, Lychee accepts video an images. The following formats are accepted:
+`*.jpg, *.jpeg, *.png, *.gif, *.ogv, *.mp4, *.webm, *.mov`
+
+If you're uploading video files, make sure to increase your upload limits in `php.ini`.  See the [Basic Requirements](https://github.com/LycheeOrg/Lychee/wiki/Installation) section for more information.
 
 #### What is new?
 Take a look at the [Changelog](Changelog) to see what's new.
