@@ -4,6 +4,16 @@ If Lychee is not working properly, try to open `plugins/Diagnostics/index.php`. 
 #### What do I need to run Lychee on my server?
 To run Lychee, everything you need is a web-server with PHP 5.5 or later and a MySQL-Database.
 
+Lychee uses a `.htaccess` file to configure the server and allow for some advanced options, like uploading from other sources via the API. If you're running an Apache server, you need to enable `.htaccess` write permissions.
+
+You can configure Apache globally in `/etc/apache2/apache2.conf` or per-directory in `etc/apache2/sites-available/your-website.conf`. Find the `<Directory>` directive and change `AllowOverride None` to `AllowOverride All` and save.
+
+```
+<Directory /var/www/your-site>
+  AllowOverride All
+</Directory>
+```
+
 #### I can't upload photos
 If you experience problems uploading large photos, you might want to change the PHP parameters in `.htaccess` (if you are using the PHP Apache module) or in `.user.ini` (if you are using PHP >= 5.5 with CGI or FastCGI).
 
