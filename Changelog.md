@@ -1,15 +1,24 @@
+## v3.2.6
+
+Released November 30, 2018
+
+- `New` Default Creative Commons license field in Settings. Applies to new uploads only.
+- `Fixes` Misspelling of 'Starred' Smart Album (English)
+- `Fixes` Albums not showing when 'Move' was selected on a single photo ([#129](https://github.com/LycheeOrg/Lychee/issues/129))
+- `Fixes` Previously set license saved in License field ([#120](https://github.com/LycheeOrg/Lychee/issues/120))
+
 ## v3.2.5
 
 Released November 26, 2018
 
-- `New` Creative Commons licenses available as photo metadata (#71)
+- `New` Creative Commons licenses available as photo metadata ([#71](https://github.com/LycheeOrg/Lychee/issues/71))
 - `New` "Copy to..." option is now available
 
 ## v3.2.3 and v3.2.4
 
 Released November 22, 2018
 
-- `Fixes` #112, #111 (quick fix), #110, #109, #105, LycheeOrg/Lychee-front#16.
+- `Fixes` [#112](https://github.com/LycheeOrg/Lychee/issues/112), [#111](https://github.com/LycheeOrg/Lychee/issues/111) (quick fix), [#110](https://github.com/LycheeOrg/Lychee/issues/110), [#109](https://github.com/LycheeOrg/Lychee/issues/109), [#105](https://github.com/LycheeOrg/Lychee/issues/105), LycheeOrg/Lychee-front [#16](https://github.com/LycheeOrg/Lychee/issues/16).
 - `New` small pictures (for the justified-layout)
 - `New` Lens information
 - `New` Displaying EXIF data as an overlay in the image view.
