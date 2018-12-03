@@ -28,13 +28,14 @@ memory_limit = 256M
 ```
 
 #### Which browsers are supported?
-Lychee supports the latest versions of Google Chrome, Apple Safari, Mozilla Firefox, Opera and Microsoft Internet Explorer. Make sure you are always running the newest version.
+
+* Lychee supports the latest versions of Google Chrome, Apple's Safari, Mozilla Firefox, Opera, and Microsoft Internet Explorer.
+* If you experience any issues with Lychee and wish to report it, make sure to specify the browser you're using and the version of it
 
 #### Which file formats are supported?
-Since 3.2.1, Lychee accepts video an images. The following formats are accepted:
-`*.jpg, *.jpeg, *.png, *.gif, *.ogv, *.mp4, *.webm, *.mov`
 
-If you're uploading video files, make sure to increase your upload limits in `php.ini`.  See the [Basic Requirements](https://github.com/LycheeOrg/Lychee/wiki/Installation) section for more information.
+* Lychee supports most image formats, and since version 3.2.1 some video formats as well. Specifically, `*.jpg`, `*.jpeg`, `*.png`, `*.gif`, `*.ogv`, `*.mp4`, `*.webm`, and `*.mov` are accepted.
+* If you're uploading video files, make sure to increase your upload limits in `php.ini`.  See the [Basic Requirements](https://github.com/LycheeOrg/Lychee/wiki/Installation) section for more information.
 
 #### What is new?
 Take a look at the [Changelog](Changelog) to see what's new.
@@ -116,7 +117,8 @@ There's a problem with images compressed by ImageOptim. [Read more.](https://git
 
 #### How to change the title of the site?
 
-[changing the title](https://github.com/LycheeOrg/Lychee/blob/master/index.html#L6) should do the job.
+* In `index.html`, [change the text inside the `<title>` tag around line 6](https://github.com/LycheeOrg/Lychee/blob/master/index.html#L6) from `Lychee` to your desired site title.
+* This may prevent you from doing a `git pull` if there are any upstream changes to `index.html`
 
 #### How to reset username and password?
 Simply delete the whole `lychee_settings` table from the database. Lychee will regenerate it and ask you to enter a new username and password.
