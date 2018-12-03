@@ -133,3 +133,39 @@ In [index.html](https://github.com/LycheeOrg/Lychee/blob/master/index.html#L20) 
 [data-id="r"] { display:none; }
  </style>
  ```
+
+#### Lychee-front is not found
+
+* You may see a similar message in the Diagnostics logs:
+```
+/var/www/media/Lychee-front/package.json not found. Please do: git submodule init ; git submodule update
+```
+
+* You can attempt to do the suggested commands, but if they fail, you can manually pull-in Lychee-front:
+```
+git clone --recurse-submodules 'https://github.com/LycheeOrg/Lychee-front.git' '/var/www/media/Lychee-front'
+```
+
+* ...and take note that if you use `git pull` to perform updates on your Lychee folder, you'll also have to do it on the manually pulled-in `Lychee-front` folder as well:
+```
+git -C '/var/www/media/Lychee-front' pull origin 'master'
+```
+
+#### upstream sent too big header
+
+* If using `nginx`, try adding the following to Lychee's config and reload nginx's service:
+```
+fastcgi_buffers 16 16k; 
+fastcgi_buffer_size 32k;
+```
+
+#### Composer can't create a cache directory
+
+* When running Composer, you may notice the following warning:
+```
+Cannot create cache directory /home/$USER/.composer/cache/files/, or directory is not writable. Proceeding without cache
+```
+* You can specify Composer's cache directory with the environment variable `COMPOSER_CACHE_DIR=`. For Lychee, the cache is not necessary, and you can both disable it and hide the warning by specifying the location of the cache as `/dev/null` ([information](https://github.com/composer/composer/commit/fd6455218e304e9b484bebb0efcdb67bb52d051d)):
+```
+COMPOSER_CACHE_DIR='/dev/null' composer update --working-dir='/var/www/Lychee'
+```
