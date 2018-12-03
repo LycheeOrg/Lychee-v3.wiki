@@ -1,10 +1,8 @@
 ### 1. Basic Requirements
 
-Everything you need is a web-server with PHP 5.5 or later, composer and a MySQL-Database.
-
-The following PHP extensions must be activated:
-
-	session, exif, mbstring, gd, mysqli, json, zip, imagick
+* A web server (Apache, nginx, etc)
+* A MySQL database (MariaDB also works)
+* PHP 5.5 or later with the following extensions: `session`, `exif`, `mbstring`, `gd`, `mysqli`, `json`, `zip`, and optionally, `imagick`
 
 To use Lychee without restrictions, we recommend to increase the values of the following properties in `php.ini`:
 
@@ -26,9 +24,9 @@ Since release 3.2.0, Lychee allows the upload of videos. In order to have thumbn
 
 Note: As soon as `php-ffmpeg` is available, Lychee tries to create thumbnails for uploaded videos. If `php-ffmpeg`is available but not `ffmpeg`, Lychee will fail to upload a video into the gallery.
 
-### 2. Download and install dependencies
+### 2. Download Lychee
 
-The easiest way to download Lychee is with `git` and install php libraries with composer:
+* The easiest way to download Lychee is with `git`:
 
 ```
 git clone --recurse-submodules https://github.com/LycheeOrg/Lychee.git
@@ -38,10 +36,14 @@ This will also download this Wiki and the source of [Lychee frontend](https://gi
 
 ### 3. Install PHP dependencies
 
-First install [composer](https://getcomposer.org/) if not already available then do:
+* `cd` into Lychee's folder and run `composer update`
+* Alternatively, use the `--working-dir=` command-line argument to specify Lychee's folder
 ```
-cd Lychee
+cd /var/www/Lychee
 composer update
+```
+```
+composer update --working-dir=/var/www/Lychee
 ```
 
 ### 4. Permissions
