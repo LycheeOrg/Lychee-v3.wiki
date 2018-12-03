@@ -136,24 +136,24 @@ In [index.html](https://github.com/LycheeOrg/Lychee/blob/master/index.html#L20) 
 
 #### Lychee-front is not found
 
-* You may see a similar message in the Diagnostics logs:
+* You may see this or a similar message in the Diagnostics logs:
 ```
-/var/www/media/Lychee-front/package.json not found. Please do: git submodule init ; git submodule update
-```
-
-* You can attempt to do the suggested commands, but if they fail, you can manually pull-in Lychee-front:
-```
-git clone --recurse-submodules 'https://github.com/LycheeOrg/Lychee-front.git' '/var/www/media/Lychee-front'
+/var/www/Lychee/Lychee-front/package.json not found. Please do: git submodule init ; git submodule update
 ```
 
-* ...and take note that if you use `git pull` to perform updates on your Lychee folder, you'll also have to do it on the manually pulled-in `Lychee-front` folder as well:
+* You can attempt to do the suggested commands, but if they should fail, you can manually pull-in Lychee-front:
 ```
-git -C '/var/www/media/Lychee-front' pull origin 'master'
+git clone --recurse-submodules 'https://github.com/LycheeOrg/Lychee-front.git' '/var/www/Lychee/Lychee-front'
+```
+
+* ...and take note that if you use `git pull` to perform updates on your Lychee folder, you'll have to also do it on the manually pulled-in `Lychee-front` folder:
+```
+git -C '/var/www/Lychee/Lychee-front' pull origin 'master'
 ```
 
 #### upstream sent too big header
 
-* If using `nginx`, try adding the following to Lychee's config and reload nginx's service:
+* This error may be seen from your browser's console if you're trying to debug something with Lychee. If using `nginx`, try adding the following to Lychee's config and reload nginx's service:
 ```
 fastcgi_buffers 16 16k; 
 fastcgi_buffer_size 32k;
