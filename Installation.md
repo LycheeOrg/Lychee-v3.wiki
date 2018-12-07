@@ -24,6 +24,12 @@ Since release 3.2.0, Lychee allows the upload of videos. In order to have thumbn
 
 Note: As soon as `php-ffmpeg` is available, Lychee tries to create thumbnails for uploaded videos. If `php-ffmpeg`is available but not `ffmpeg`, Lychee will fail to upload a video into the gallery.
 
+#### 1.2 HTTPS
+
+HTTPS is strongly recommended for any public-facing installation. It is possible to obtain a free certificate from services such as [LetsEncrypt](https://letsencrypt.org/).
+
+If you choose not to use HTTPS, you may need to disable or review the `Content-Security-Policy` header in Lychee's .htaccess file.
+
 ### 2. Download Lychee
 
 * The easiest way to download Lychee is with `git`:
