@@ -1,3 +1,14 @@
+## v3.2.7
+
+Released December 11, 2018
+
+- `New` Album-level licenses
+(**WARNING**: All photo-level licenses will be reset when this update is applied.)
+- `New` Added script to generate "small" size files for existing images
+- `Fixes` Center align play icon in video thumbnail ([#133](https://github.com/LycheeOrg/Lychee/issues/133))
+- `Fixes` Missing "small" folder in 3.2.6 release ([#146](https://github.com/LycheeOrg/Lychee/issues/146))
+- `Fixes` Other minor bugfixes
+
 ## v3.2.6
 
 Released November 30, 2018
