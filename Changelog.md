@@ -5,6 +5,7 @@ Released December 11, 2018
 - `New` Album-level licenses
 (**WARNING**: All photo-level licenses will be reset when this update is applied.)
 - `New` Added script to generate "small" size files for existing images
+- `Improved` Update link on login dialog directs to the [Releases](https://github.com/LycheeOrg/Lychee/releases) page rather than the Readme.
 - `Fixes` Center align play icon in video thumbnail ([#133](https://github.com/LycheeOrg/Lychee/issues/133))
 - `Fixes` Missing "small" folder in 3.2.6 release ([#146](https://github.com/LycheeOrg/Lychee/issues/146))
 - `Fixes` Other minor bugfixes
