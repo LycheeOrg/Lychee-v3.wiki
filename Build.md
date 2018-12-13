@@ -25,3 +25,10 @@ While developing, you might want to use the following command to automatically b
 ```
 npm start
 ```
+
+### Update the source code
+
+```
+git pull
+git submodule update
+```
