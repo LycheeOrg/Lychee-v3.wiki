@@ -19,4 +19,4 @@ git pull
 
 ### Changelog
 
-Take a look at the [Changelog](Changelog) to see what's new.
+Take a look at the [Changelog](Changelog) to see what's new and to check for any actions that may be required.
