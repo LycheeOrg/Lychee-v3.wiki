@@ -42,14 +42,14 @@ This will also download this Wiki and the source of [Lychee frontend](https://gi
 
 ### 3. Install PHP dependencies
 
-* `cd` into Lychee's folder and run `composer update`
+* `cd` into Lychee's folder and run `composer install`
 * Alternatively, use the `--working-dir=` command-line argument to specify Lychee's folder
 ```
 cd /var/www/Lychee
-composer update
+composer install
 ```
 ```
-composer update --working-dir=/var/www/Lychee
+composer install --working-dir=/var/www/Lychee
 ```
 
 ### 4. Permissions
