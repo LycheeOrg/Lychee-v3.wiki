@@ -17,6 +17,8 @@ You can configure Apache globally in `/etc/apache2/apache2.conf` or per-director
 #### I can't upload photos
 If you experience problems uploading large photos, you might want to change the PHP parameters in `.htaccess` (if you are using the PHP Apache module) or in `.user.ini` (if you are using PHP >= 5.5 with CGI or FastCGI).
 
+> If you modify the `.user.ini` file, you may want to run `git update-index --assume-unchanged .user.ini` afterwards.
+
 If possible, change these settings directly in your `php.ini`. We recommend to increase the values of the following properties:
 
 ```
