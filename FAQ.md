@@ -28,8 +28,9 @@ upload_max_size = 100M
 upload_max_filesize = 20M
 memory_limit = 256M
 ```
-You may need to increase the header buffer size on ngnix if you're using FastCGI:
+#### upstream sent too big header
 
+* This error may be seen from your browser's console if you're trying to debug something with Lychee. If using `nginx`, try adding the following to Lychee's config and reload nginx's service:
 ```
 fastcgi_buffers 16 16k; 
 fastcgi_buffer_size 32k;
@@ -159,14 +160,6 @@ git clone --recurse-submodules 'https://github.com/LycheeOrg/Lychee-front.git' '
 * ...and take note that if you use `git pull` to perform updates on your Lychee folder, you'll have to also do it on the manually pulled-in `Lychee-front` folder:
 ```
 git -C '/var/www/Lychee/Lychee-front' pull origin 'master'
-```
-
-#### upstream sent too big header
-
-* This error may be seen from your browser's console if you're trying to debug something with Lychee. If using `nginx`, try adding the following to Lychee's config and reload nginx's service:
-```
-fastcgi_buffers 16 16k; 
-fastcgi_buffer_size 32k;
 ```
 
 #### Composer can't create a cache directory
