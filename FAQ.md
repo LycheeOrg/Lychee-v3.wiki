@@ -28,6 +28,12 @@ upload_max_size = 100M
 upload_max_filesize = 20M
 memory_limit = 256M
 ```
+You may need to increase the header buffer size on ngnix if you're using FastCGI:
+
+```
+fastcgi_buffers 16 16k; 
+fastcgi_buffer_size 32k;
+```
 
 #### Which browsers are supported?
 
