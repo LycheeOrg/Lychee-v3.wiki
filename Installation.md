@@ -2,7 +2,7 @@
 
 * A web server (Apache, nginx, etc)
 * A MySQL database (MariaDB also works)
-* PHP 5.5 or later with the following extensions: `session`, `exif`, `mbstring`, `gd`, `mysqli`, `json`, `zip`, and optionally, `imagick`
+* PHP 7.1 or later with the following extensions: `session`, `exif`, `mbstring`, `gd`, `mysqli`, `json`, `zip`, and optionally, `imagick`
 
 To use Lychee without restrictions, we recommend to increase the values of the following properties in `php.ini`:
 
