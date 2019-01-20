@@ -144,6 +144,16 @@ In [index.html](https://github.com/LycheeOrg/Lychee/blob/master/index.html#L20) 
 [data-id="r"] { display:none; }
  </style>
  ```
+#### How to disable the 'zoom' animation while browsing pictures?
+
+Add the following custom CSS to your `user.css` or via the settings menu:
+```css
+#image {
+  transition: none !important;
+  animation-name: none !important;
+  animation-duration: 0 !important;
+}
+```
 
 #### Lychee-front is not found
 
@@ -172,14 +182,3 @@ Cannot create cache directory /home/$USER/.composer/cache/files/, or directory i
 ```
 COMPOSER_CACHE_DIR='/dev/null' composer update --working-dir='/var/www/Lychee'
 ```
-
-#### How to disable the 'zoom' animation while browsing pictures?
-
-Add the following custom CSS:
-```html
-#image {
-  transition: none !important;
-  animation-name: none !important;
-  animation-duration: 0 !important;
-}
- ```
