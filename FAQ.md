@@ -172,3 +172,13 @@ Cannot create cache directory /home/$USER/.composer/cache/files/, or directory i
 ```
 COMPOSER_CACHE_DIR='/dev/null' composer update --working-dir='/var/www/Lychee'
 ```
+
+#### How to disable the 'zoom' animation while browsing pictures?
+
+Add the following custom CSS:
+
+```#image {
+  transition: none !important;
+  animation-name: none !important;
+  animation-duration: 0 !important;
+}```
