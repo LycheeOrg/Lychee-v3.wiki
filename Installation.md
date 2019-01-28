@@ -40,6 +40,12 @@ git clone --recurse-submodules https://github.com/LycheeOrg/Lychee.git
 
 This will also download this Wiki and the source of [Lychee frontend](https://github.com/LycheeOrg/Lychee-front/).
 
+Make sure to set the correct owner for the files:
+
+```
+chown -R www-data:www-data Lychee
+```
+
 ### 3. Install PHP dependencies
 
 * `cd` into Lychee's folder and run `composer install`
