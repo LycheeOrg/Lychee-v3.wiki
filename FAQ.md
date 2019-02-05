@@ -182,3 +182,6 @@ Cannot create cache directory /home/$USER/.composer/cache/files/, or directory i
 ```
 COMPOSER_CACHE_DIR='/dev/null' composer update --working-dir='/var/www/Lychee'
 ```
+
+#### I'm importing a lot of photos using "Import from Server" and Lychee times out before it's done
+Since 3.2.11 there's an advanced setting `php_script_limit`.  If set to `1` it will remove PHP's execution time limit from the "Import from Server" function. This should be used with caution and reset to `0` once your  import is complete.
