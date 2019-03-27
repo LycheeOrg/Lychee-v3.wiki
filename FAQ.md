@@ -1,6 +1,9 @@
 #### Lychee is not working
 If Lychee is not working properly, try to open `plugins/Diagnostics/index.php`. This script will display all errors it can find.
 
+If your Lychee installation looks like the image below (credit: [Wh00ps13](https://github.com/Wh00ps13)) check your folder [permissions](https://github.com/LycheeOrg/Lychee/wiki/Installation#4-permissions). If you're not using SSL, check your [.htaccess file](https://github.com/LycheeOrg/Lychee/wiki/Installation#12-https).
+![Symbols](https://user-images.githubusercontent.com/48535573/54320044-f31e6f80-45eb-11e9-8901-136620961931.png)
+
 #### What do I need to run Lychee on my server?
 To run Lychee, everything you need is a web-server with PHP 5.5 or later and a MySQL-Database.
 
