@@ -1,3 +1,88 @@
+## v3.2.14
+
+Released March 28, 2019
+
+- `Updates` Add primary key to settings table (#221)
+- `Updates` Add git source commit/branch/repo to Diagnostics page
+- `Updates` Use better lens tags from exiftool if present (if exiftool is enabled) (#235)
+- `Updates` Accept larger input from exiftool
+- `Updates` Make photo/album IDs more consistent
+- `New` Add fullscreen support to album and photo views (#228)
+- `Updates` Use sortingAlbums and sortingPhotos even if logged out.
+- `Updates` Hide passwords. Add password confirmation.
+
+- `Fixes` #220, #222, #234, 'F' and 'f' hotkey behaviour and some spelling mistakes (#229)
+
+## v3.2.13
+
+Released February 20, 2019
+
+- `New` Add "unjustified" layout
+- `Updates` Improve Diagnostics page
+- `Fixes` #194, #196, #205, #208
+
+## v3.2.12
+
+Released February 12, 2019
+
+- `New` Add usage of exiftool to get exif tags from camera #189 
+Using exiftool for getting exif tags make available a lot more tags than the built-in functionality in PHP. Using exiftool will make eg. lens info available without having to rely on that users have exported a raw from Ligthroom.
+**This setting needs to be enabled via the `more` menu as it makes system calls.**
+- `Fixes` image size missing from about #188
+
+## v3.2.11
+
+Released February 3, 2019
+
+- `New` Add description overlay and takestamps overlay in addition to Exif. Closes #167
+- `New` Add Setting to remove script execution time limit during imports. Fixes #177
+  This setting can only be activated via the `More` setting and at user owns risks.
+
+## v3.2.10
+
+Released January 19, 2019
+
+- `New` Switch to InnoDB engine. Closes #169
+- `New` Add setting to decide whether to delete photos from source when imported. Fixes #173
+- `New` Use existing albums (if available) when importing from server
+- Remove '[Import] ' prefix for albums created by import
+
+## v3.2.9
+
+Released January 9, 2019
+
+Nothing major here. Just a bunch of small bug fixes
+
+**WARNING**: Lychee now requires PHP 7.1 ( http://php.net/supported-versions.php )
+
+- `Fixes`  Cross-Origin Request Blocked: https://lycheeorg.github.io/update.json ( #121 )
+ The server is now doing the check for update (on `Session::init`) if this one fail, the user will do an ajax request to check if an update is available.
+- `Fixes` Syntax Error in Session.php ( #153 )
+- `Fixes` Small bugs ( #136 ,  #157 , #159 ,  #163 , #166 )
+- `Fixes` lychee uploading pics into uploads/thumb folder only  ( #148 , #165 )
+- `Updates` German translations ( #161 )
+
+## v3.2.8
+
+Released December 26, 2018
+
+- `Fixes` Site broken (#157)
+
+- `New` Admins can now access all settings via `Settings -> more` at the bottom of the page.
+**WARNING**: it is now easier to break your installation.
+- `New` Admins can now create a specific `user.css` file that will be loaded in addition to the `main.css` one. This css file can be modified at the bottom of the `Settings` screen.
+- `New` Admins can now define the default size for their medium and small images (via the advanced settings).
+
+- `Fixes` Turn off zoom-in animation when switching photos (#154)
+- `Fixes` Setting // Image Size Definition // Small, Medium, large // With Default values (#152)
+- `Fixes` "Display EXIF data overlay" can toggled with click on image (#151)
+- `Fixes` "play-icon.png" should be in "lychee-front/images" not root (#150) It is now placed in `dist`
+- `Fixes` Shutter speed for long time exposures is displayed as fraction (#149)
+- `Fixes` [Wish] Custom Size Image Creation (#141)
+- `Fixes` New album doesn't show after create unless you refresh page (#135)
+- `Fixes` Unable to edit settings table in database (#80)
+- `Fixes` Hover-Over Blue Border/Square Highlights (#51)
+
 ## v3.2.7
 
 Released December 11, 2018
