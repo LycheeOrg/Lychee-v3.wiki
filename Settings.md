@@ -57,4 +57,22 @@ If `1`, Lychee will use Imagick when available. Disable [Imagick](http://www.ima
 
 	skipDuplicates = [0|1]
 
-Lychee will skip the upload of existing photos when actived.
+If `1`, Lychee will skip the upload of existing photos.
+
+#### Delete imported photos
+
+	deleteImported = [0|1]
+
+If `1` (default), Lychee will attempt to delete photos imported using the "Import from Server" feature.
+
+#### PHP Script Limit
+
+	php_script_limit = [0|1]
+
+If `1`, Lychee will bypass PHP's script execution time limit. This is designed for big imports and should only be used sparingly, resetting to `0` when not required.
+
+#### Use `exiftool`
+
+	useExiftool = [0|1]
+
+If `1`, Lychee will call `exiftool` to obtain more EXIF data when uploading or importing new photos. If `0`, it will use PHP's built in `exif_read_data` function.
