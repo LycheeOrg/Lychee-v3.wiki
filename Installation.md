@@ -58,12 +58,14 @@ composer install
 composer install --working-dir=/var/www/Lychee
 ```
 
-### 4. Permissions
+### 4. Permissions and dependencies
 
-Change the permissions of `uploads/`, `data/` and all their subfolders. Sufficient read/write privileges are required.
+Change the permissions of `uploads/`, `dist/`, `data/` and all their subfolders. Sufficient read/write privileges are required.
 
 ```
-chmod -R 775 uploads/ data/
+touch dist/user.css
+chmod -R 775 uploads/ dist/
+chmod -R 750 data/
 ```
 
 ### 5. Finish
