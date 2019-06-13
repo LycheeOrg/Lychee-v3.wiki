@@ -110,6 +110,7 @@ with
 $ffprobe = FFMpeg\FFProbe::create(array(
         'ffmpeg.binaries'  => '/usr/bin/ffmpeg',
         'ffprobe.binaries' => '/usr/bin/ffprobe',
+));
 $ffmpeg = FFMpeg\FFMpeg::create(array(
         'ffmpeg.binaries'  => '/usr/bin/ffmpeg',
         'ffprobe.binaries' => '/usr/bin/ffprobe',
