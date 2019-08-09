@@ -89,7 +89,7 @@ mysql -u user -p Lychee < lychee_backup.sql
 ```
 
 #### Can I use my existing folder-structure?
-No. Lychee has it's own folder-structure and database. Please upload or import all your photos to use them.
+No. Lychee has its own folder-structure and database. Please upload or import all your photos to use them.
 
 #### Can I upload videos?
 Yes, but you will need to change this property for a bigger value:
