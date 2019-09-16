@@ -5,7 +5,7 @@ If your Lychee installation looks like the image below (credit: [Wh00ps13](https
 ![Symbols](https://user-images.githubusercontent.com/48535573/54320044-f31e6f80-45eb-11e9-8901-136620961931.png)
 
 #### What do I need to run Lychee on my server?
-To run Lychee, everything you need is a web-server with PHP 5.5 or later and a MySQL-Database.
+To run Lychee, everything you need is a web-server with PHP 7.2 or later and a MySQL-Database.
 
 Lychee uses a `.htaccess` file to configure the server and allow for some advanced options, like uploading from other sources via the API. If you're running an Apache server, you need to enable `.htaccess` write permissions.
 
